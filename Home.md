@@ -1,10 +1,11 @@
 # Introduction to COCINA
 The COCINA data model will structure all forms of metadata (technical, content, access, etc.) in the next generation Stanford Digital Repository. Systems will transition incrementally off of the current backend, Fedora 3 and its internal data model, into the new COCINA model. ETDs have already made the change, with the new self-deposit app (replacing Hydrus) upcoming.
 
-The COCINA model is described fully in an [Open API spec](https://github.com/sul-dlss/cocina-models/blob/master/openapi.yml).
-
 # The COCINA descriptive metadata model
 Descriptive metadata comprises one piece of the overall COCINA data model. It encompasses metadata whose primary purpose is to facilitate discovery and display.
+
+## Descriptive data model specifications
+The COCINA descriptive data model is fully documented in the [Open API spec](https://github.com/sul-dlss/cocina-models/blob/master/openapi.yml) and as a [JSON Schema](https://github.com/sul-dlss-labs/cocina-descriptive-metadata/blob/master/description_cocina_schema_v4.json). [MODS-COCINA mappings](https://github.com/sul-dlss-labs/cocina-descriptive-metadata/tree/master/mods_cocina_mappings) are also available.
 
 ## Design principles
 **1. Practice schema neutrality.**
@@ -21,3 +22,11 @@ A metadata model that cannot in its standard usage support the desired results i
 
 **5. Provide data fit for use.**
 Discovery systems depend on appropriate data to support their function. The data model should be able to provide that data at the necessary level of granularity, using particular vocabularies, and structured in a way systems can easily parse.
+
+## Structural principles
+
+**1. Reusable components.**
+The descriptive data model uses the same basic value structure as the basis for most properties. Larger-scale pieces are also repeated whenever possible. For example, "contributor" is structured the same whether it appears as a contributor to the resource, to an event in the history of the resource, or to the metadata itself. This promotes consistency and reduces complexity across the model.
+
+**2. Typed values rather than specialized properties.**
+Whenever possible, the model utilizes value-type pairs rather than specialized properties.
