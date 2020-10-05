@@ -29,4 +29,7 @@ Discovery systems depend on appropriate data to support their function. The data
 The descriptive data model uses the same basic value structure as the basis for most properties. Larger-scale pieces are also repeated whenever possible. For example, "contributor" is structured the same whether it appears as a contributor to the resource, to an event in the history of the resource, or to the metadata itself. This promotes consistency and reduces complexity across the model.
 
 **2. Typed values rather than specialized properties.**
-Whenever possible, the model utilizes value-type pairs rather than specialized properties.
+Whenever possible, the model utilizes value-type pairs rather than specialized properties. The type vocabulary can expand without necessitating the addition of new properties to the schema. Types can be as specific as needed, supporting the creation of data fit for use for a particular application.
+
+**3. Constraints expressed in metadata application profile rather than hard-coded into the schema.**
+Shifting the basis for validation from the schema to an application profile enables greater flexibility. The schema provides the general data framework, while an application profile can be tailored for a particular context. Identifying a new context may produce a new application profile, but does not require changing the schema.
