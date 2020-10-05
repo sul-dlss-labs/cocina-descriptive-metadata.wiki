@@ -45,7 +45,7 @@
 * contributor
 * location
 * note
-## language and valueLanguage##
+## language and valueLanguage ##
 * all basic value properties
 * script
 ## access ##
