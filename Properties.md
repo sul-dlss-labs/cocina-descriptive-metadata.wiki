@@ -25,7 +25,49 @@
 * qualifier
 * note
 * valueLanguage
+* appliesTo
 
 # Container properties #
 * structuredValue
 * parallelValue
+
+# Subproperties #
+## contributor ##
+* name
+* type
+* status
+* role
+* identifier
+* note
+## event ##
+* type
+* date
+* contributor
+* location
+* note
+## language ##
+* script
+## access ##
+* url
+* physicalLocation
+* accessContact
+* digitalRepository
+* note
+## adminMetadata ##
+* contributor
+* event
+* language
+* note
+* standard
+* identifier
+## source ##
+* code
+* uri
+* value
+* note
+## standard ##
+* code
+* uri
+* value
+* note
+* source
