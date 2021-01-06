@@ -116,7 +116,7 @@
 * event > see event subproperties, repeatable
 * language > see language subproperties, repeatable
 * note > core value object, repeatable
-* standard > see standard subproperties
+* metadataStandard > see standard subproperties, repeatable
 * identifier > core value object, repeatable
 ## source ##
 * code > string
